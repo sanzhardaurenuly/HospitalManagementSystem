@@ -1,0 +1,29 @@
+--- 1. Unique IDs ---
+1 2 3 4
+--- 2. Invalid constructor input ---
+ID: 5, Name: Unknown, Age: 0, Specialization: Not assigned, Salary: 0.0
+ID: 6, Name: Unknown, Age: 0, Diagnosis: Not assigned, Balance: 0.0
+--- 3. Invalid setters ---
+false false false
+ID: 2, Name: Aigerim Sadykova, Age: 41, Specialization: Cardiology, Salary: 650000.0
+--- 4. Charge 2000 to balance 5000 ---
+true 7000.0
+--- 5. Pay 3000 from balance 7000 ---
+true 4000.0
+--- 6. Pay 5000 from balance 4000 ---
+false 4000.0
+--- 7. Zero, negative and nonfinite amounts ---
+0.0: charge false, pay false, balance 4000.0
+-50.0: charge false, pay false, balance 4000.0
+NaN: charge false, pay false, balance 4000.0
+Infinity: charge false, pay false, balance 4000.0
+overflow charge: false, balance still finite: true
+--- 8. Appointment sees the new specialization ---
+Appointment: Date: 2027-01-12, Time: 09:30, Room: 101
+Patient #1: Arman Bekov, age 34, diagnosis: Hypertension, balance: 4000.0
+Doctor #2: Aigerim Sadykova, age 41, specialization: Cardiac Surgery, salary: 650000.0
+--- 9. Department and owned details ---
+Department: Heart Center
+Doctor #2: Aigerim Sadykova, age 41, specialization: Cardiac Surgery, salary: 650000.0
+Doctor #4: Unknown, age 0, specialization: Not assigned, salary: 0.0
+Date: Not assigned, Time: Not assigned, Room: 101, Patient: [ID: 1, Name: Arman Bekov, Age: 34, Diagnosis: Hypertension, Balance: 4000.0], Doctor: [ID: 2, Name: Aigerim Sadykova, Age: 41, Specialization: Cardiac Surgery, Salary: 650000.0]
